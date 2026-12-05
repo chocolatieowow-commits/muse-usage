@@ -1,8 +1,8 @@
 {
-  "used_percent": 0,
-  "left_percent": 100,
+  "used_percent": 5,
+  "left_percent": 95,
   "reset_at": "2026-12-12T14:08:00+09:00",
   "reset_text": "Reset Dec 12 (Sat) 14:08",
-  "updated_at": "2026-12-05T14:09:02+09:00",
-  "updated_text": "12/5 14:09 時点"
+  "updated_at": "2026-12-05T20:08:57+09:00",
+  "updated_text": "12/5 20:08 時点"
 }
